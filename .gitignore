@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# Build directories
+build/
+dist/
+out/
+
+# Environment variables
+.env*
+!.env.example
+
+# Logs
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docusaurus
+.docusaurus/
+.cache/
+
+# TypeScript
+*.tsbuildinfo
+dist/
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.temp
